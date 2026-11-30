@@ -44,5 +44,6 @@ Each type of user has their own portal:
 
 - Aya Ahmed Shafiq: team leader, full-stack development
 - Alaa Elsayed
-- Reem
-- Shahd
+- aya Ibrahim 
+- Reem Shahd
+- Shahd abd elmoeaz
